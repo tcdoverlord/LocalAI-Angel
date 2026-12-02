@@ -1,4 +1,4 @@
-grpcio==1.83.1
+grpcio==1.85.4
 protobuf
 certifi
 packaging==26.3
